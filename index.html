@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FORM</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>Registration Form</h1>
+      <a href="table.php" class="btntable">View Registered Users</a>
+
+      <form action="register.php" method="post">
+        <div class="row">
+          <div class="inputs">
+            <label for="name">First Name</label>
+            <input type="text" name="firstname" required />
+          </div>
+          <div class="inputs">
+            <label for="name">Last Name</label>
+            <input type="text" name="lastname" required />
+          </div>
+          </div>
+          <div class="inputs">
+            <label for="dob">Date Of Birth</label>
+            <input type="date" name="dob" required />
+          </div>
+          <div class="inputs">
+            <label for="email">Email</label>
+            <input type="email" name="Email" required />
+          </div>
+          <div class="inputs">
+            <label for="phone">Phone Number</label>
+            <input type="tel" name="phonenum" required />
+          </div>
+          <div class="formbtns">
+            <button type="reset" id="resetbtn">Reset</button>
+            <button type="submit" id="subbtn">Submit</button>
+          </div>
+      </form>
+    </div>
+  </body>
+</html>
